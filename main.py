@@ -1,7 +1,7 @@
 """Washout seat rotation for hourly Solana bars (bars-replay/v1).
 
 Cash by default. A seat opens only on a washed-out name: down at least
-3% over the last 8 hourly closes while the last 3 hours are not still
+3% over the last 7 hourly closes while the last 3 hours are not still
 in freefall (no worse than -3%). Four seats of 24% of equity each,
 deepest washout first. A seat banks at +3.5% over its cost basis, cuts
 at -5%, and is recycled after 24 bars whatever happened, so capital
@@ -20,7 +20,7 @@ import sys
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "vendor"))
 import makefun_bars
 
-LOOK = 8            # washout lookback, bars
+LOOK = 7            # washout lookback, bars
 DIP = 0.030         # minimum 7-bar drop to open a seat
 MOM_FLOOR = 0.030   # 3-bar return must be above -3% (not freefall)
 TAKE = 0.035        # bank the bounce

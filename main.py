@@ -2,7 +2,7 @@
 
 Cash by default. A seat opens only on a washed-out name: down at least
 3% over the last 7 hourly closes while the last 3 hours are not still
-in freefall (no worse than -3%). Four seats of 24% of equity each,
+in freefall (no worse than -2%). Four seats of 24% of equity each,
 deepest washout first. A seat banks at +3.5% over its cost basis, cuts
 at -5%, and is recycled after 24 bars whatever happened, so capital
 keeps rotating into fresh washouts instead of sitting in stale trades.
@@ -22,7 +22,7 @@ import makefun_bars
 
 LOOK = 7            # washout lookback, bars
 DIP = 0.030         # minimum 7-bar drop to open a seat
-MOM_FLOOR = 0.030   # 3-bar return must be above -3% (not freefall)
+MOM_FLOOR = 0.020   # 3-bar return must be above -2% (not freefall)
 TAKE = 0.035        # bank the bounce
 CUT = 0.050         # cut a seat that keeps bleeding
 HOLD = 24           # recycle a seat after this many bars
